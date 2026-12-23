@@ -1,0 +1,26 @@
+{
+  "name": "日语进阶工作室 2.0 · 听读・词库・造句・对话闯关",
+  "short_name": "日语工作室2",
+  "description": "1124条语料（含400高频词5维循环考察、8章24关场景闯关、10场多轮对话、30引导造句、30动词变形、25助词辨析、本地跟读录音对比与跨端同步码），100%离线支持iPhone与PC。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#f3f6fb",
+  "background_color": "#f3f6fb",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
